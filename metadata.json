@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Hire",
+  "description": "AI-powered recruitment and candidate screening platform with explainable scoring, candidate comparison, and a context-aware recruitment assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
